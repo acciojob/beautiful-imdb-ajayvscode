@@ -1,2 +1,56 @@
+/* Page & Container Styling */
+body {
+  background-color: #121212;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 40px 20px;
+}
 
-/* Your CSS Code here. */
+.movieContainer {
+  max-width: 700px;
+  margin: 0 auto;
+  text-align: center;
+  background-color: #1e1e1e;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+}
+
+.movieTitle {
+  color: #f5c518; /* IMDb Gold */
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+.movieMeta {
+  color: #b3b3b3;
+  font-size: 14px;
+  margin-bottom: 24px;
+}
+
+/* Mandatory: Movie Poster */
+.moviePic {
+  height: 400px;
+  width: 280px;
+  opacity: 0.9;
+  object-fit: cover;
+  border-radius: 8px;
+  transition: opacity 0.3s ease;
+}
+
+.moviePic:hover {
+  opacity: 1;
+}
+
+/* Mandatory: Movie Description */
+.movieDetail {
+  position: relative;
+  top: 20px;
+  width: 80%;
+  text-align: center;
+  font-size: 18px;
+  margin: 0 auto 20px auto;
+  line-height: 1.6;
+  color: #e0e0e0;
+}
